@@ -196,6 +196,8 @@ They slipped and think they may have broken their arm. They're in pain and need 
 
 Built with ❤️ at DevFest 2026
 
+Project by Zurabi Kochiashvili, Aaron Munford, Raymond Lee, and Joe Yang.
+
 ---
 
 ## 📄 License
